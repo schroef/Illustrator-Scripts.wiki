@@ -1,0 +1,1 @@
+i use this so i can upload images, its not a real wiki 
